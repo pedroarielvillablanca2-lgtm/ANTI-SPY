@@ -1,0 +1,16 @@
+{
+  "name": "anti-spy-app",
+  "version": "1.0.0",
+  "description": "App para Anti-Spy con Base de Datos",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "npx electron-packager . ANTI-SPY --platform=win32 --arch=x64 --out=dist --overwrite"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  },
+  "devDependencies": {
+    "electron": "^29.1.0"
+  }
+}
